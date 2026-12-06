@@ -1,0 +1,339 @@
+
+/* ALI ROZA AGRO FARM — PREMIUM DESIGN */
+
+:root {
+    --forest: #173D2B;
+    --green: #28583B;
+    --sage: #A8B99A;
+    --cream: #F7F5EC;
+    --gold: #D7C79B;
+    --text: #263B2C;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    background: var(--forest);
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.brand {
+    text-decoration: none;
+    color: var(--cream);
+    display: flex;
+    flex-direction: column;
+    line-height: 1.3;
+}
+
+.brand span {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.brand small {
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: var(--sage);
+}
+
+.navbar nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.navbar nav a {
+    color: var(--cream);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: var(--gold);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 82vh;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(16, 48, 32, 0.96),
+            rgba(25, 65, 42, 0.83)
+        );
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px 9%;
+    position: relative;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.eyebrow {
+    color: #879F79;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 7vw, 72px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero-content p {
+    color: #D6E0D1;
+    font-size: 17px;
+    max-width: 470px;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+    padding: 14px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: var(--gold);
+    color: var(--forest);
+}
+
+.secondary-btn {
+    border: 1px solid #D6E0D1;
+    color: white;
+}
+
+.primary-btn:hover,
+.secondary-btn:hover {
+    transform: translateY(-3px);
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 25px;
+    left: 9%;
+    right: 9%;
+    border-top: 1px solid rgba(255,255,255,0.25);
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #D6E0D1;
+}
+
+/* SECTIONS */
+
+.section {
+    padding: 100px 9%;
+}
+
+.section h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 5vw, 45px);
+    color: var(--forest);
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.section > p {
+    max-width: 600px;
+    color: #68766A;
+}
+
+/* ABOUT */
+
+.about {
+    background: var(--cream);
+    text-align: center;
+}
+
+.about p {
+    margin: auto;
+}
+
+/* FARM */
+
+.farm {
+    background: #EAEDE3;
+}
+
+.farm-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 45px;
+}
+
+.farm-card {
+    background: var(--cream);
+    padding: 32px 25px;
+    border-bottom: 3px solid var(--green);
+    transition: 0.3s;
+}
+
+.farm-card:hover {
+    transform: translateY(-6px);
+}
+
+.farm-card span {
+    color: #879F79;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.farm-card h3 {
+    color: var(--forest);
+    margin: 15px 0 8px;
+    font-family: Georgia, serif;
+    font-size: 21px;
+}
+
+.farm-card p {
+    color: #68766A;
+    font-size: 14px;
+}
+
+/* GALLERY */
+
+.gallery {
+    text-align: center;
+}
+
+.gallery-placeholder {
+    margin-top: 40px;
+    min-height: 250px;
+    background: #EAEDE3;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--forest);
+}
+
+.gallery-placeholder span {
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.gallery-placeholder p {
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: var(--forest);
+    color: var(--cream);
+    text-align: center;
+}
+
+.contact h2 {
+    color: var(--cream);
+}
+
+.contact p {
+    color: #D6E0D1;
+    margin: 8px auto;
+}
+
+/* FOOTER */
+
+footer {
+    background: #10291D;
+    color: #D6E0D1;
+    text-align: center;
+    padding: 40px 15px;
+}
+
+footer h3 {
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+footer small {
+    color: #A8B99A;
+    font-size: 11px;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        justify-content: center;
+        text-align: center;
+        padding: 22px 15px;
+    }
+
+    .navbar nav {
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    .hero {
+        min-height: 78vh;
+        padding: 65px 7%;
+    }
+
+    .hero-bottom {
+        left: 7%;
+        right: 7%;
+        font-size: 8px;
+    }
+
+    .section {
+        padding: 70px 7%;
+    }
+
+    .farm-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
